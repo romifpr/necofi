@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <linearGradient id="brandGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7b5e72" /> <!-- Malva -->
+      <stop offset="50%" stop-color="#4a76c9" /> <!-- Aciano -->
+      <stop offset="100%" stop-color="#2d8a81" /> <!-- Verde Azulado -->
+    </linearGradient>
+  </defs>
+
+  <!-- Background Soft Sand Dune Shape -->
+  <path d="M15,85 C35,80 65,88 85,85 C92,83.5 88,72 82,68 C70,60 55,75 35,68 C22,63.5 10,75 15,85 Z" fill="#f5efe2" opacity="0.4" />
+
+  <!-- Monogram Fusing: Letter N, Cypress branches, Wave crest and House roof -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- House Roof Peak (Connecting the N legs at the top) -->
+    <path d="M32,32 L50,18 L68,32" stroke="#d96570" stroke-width="6.5" /> <!-- Peonía Roof -->
+
+    <!-- Main N Structure & Wave Crest (Right leg curls into a wave) -->
+    <path d="M32,75 L32,32 C32,32 45,52 68,75 L68,36 C68,24 55,22 48,28" 
+          stroke="url(#brandGradient)" 
+          stroke-width="7" />
+
+    <!-- Cypress Branches (Layered on the left leg of N) -->
+    <path d="M22,48 L32,38 L42,48" stroke="#2d8a81" stroke-width="5" /> <!-- Verde Azulado Cypress -->
+    <path d="M18,62 L32,48 L46,62" stroke="#7b5e72" stroke-width="5.5" /> <!-- Malva Cypress -->
+    <path d="M14,75 L32,58 L50,75" stroke="#423635" stroke-width="6" opacity="0.85" /> <!-- Café Madera Base -->
+  </g>
+</svg>
